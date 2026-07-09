@@ -1,0 +1,17 @@
+[package]
+name = "rlp-enc-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["Rachel Wallace"]
+license = "MIT"
+description = "Command line RLP encoder for nested byte arrays"
+
+[lib]
+name = "rlp_enc"
+path = "src/lib.rs"
+
+[[bin]]
+name = "rlpenc"
+path = "src/main.rs"
+
+[dependencies]
